@@ -45,8 +45,8 @@ OS:                    Ph.D., Agribusiness & Development — UNESP (2026, defend
 Host:                  Centro de Inovação no Agronegócio (CIAg)
 Kernel:                Computer Vision x Deep Learning
 Uptime:                44 years, 4 months, 2 days
-Packages:              7 indexed papers, 17 total (Scholar: 131 citations)
-Disk:                  3 books published (2026)
+Packages:              8 indexed papers, 18 total (Scholar: 131 citations)
+Disk:                  3 books (2026) + 6 open datasets/software (Zenodo)
 Shell:                 Python / PyTorch / TensorFlow / OpenCV
 Resolution:            YOLO + BoT-SORT + Kalman Filter
 DE:                    Head of R&I (CIAg) / Collaborating Professor (UNESP)
@@ -94,14 +94,33 @@ Ph.D. in Agribusiness and Development (UNESP, 2026), college professor at FATEC 
 
 | Year | Title | Venue |
 |------|-------|-------|
+| 2026 | [OcluTrack: A Persistent Identity Tracking Framework for Individual Poultry Monitoring Under Dynamic Occlusion](https://doi.org/10.1109/ACCESS.2026.3745483) | IEEE Access |
 | 2026 | [Behavioral Welfare Monitoring in Laying Hens: From Ethology to Artificial Intelligence — A Narrative Review](https://doi.org/10.3390/agriengineering8090372) | AgriEngineering |
 | 2026 | [DynROI-Hybrid: Dynamic modeling of functional regions for feeding and drinking behavior detection in laying hens](https://doi.org/10.1016/j.compag.2026.111757) | Computers and Electronics in Agriculture |
 | 2024 | [Optimizing Deep Learning Algorithms for Effective Chicken Tracking through Image Processing](https://doi.org/10.3390/agriengineering6030160) | AgriEngineering |
 | 2023 | [Assessment of Preference Behavior of Layer Hens under Different Light Colors and Temperature Environments Using a Computer Vision System](https://doi.org/10.3390/ani13152426) | Animals |
 | 2023 | [Chicken Tracking and Individual Bird Activity Monitoring Using the BoT-SORT Algorithm](https://doi.org/10.3390/agriengineering5040104) | AgriEngineering |
 | 2022 | [Detection and Tracking of Chickens in Low-Light Images Using YOLO Network and Kalman Filter](https://doi.org/10.1007/s00521-022-07664-w) | Neural Computing & Applications |
+| 2016 | [Os Sistemas de Recomendação, Arquitetura da Informação e a Encontrabilidade da Informação](https://doi.org/10.1590/2318-08892016000300003) | Transinformação |
 
-Full list on [Google Scholar](https://scholar.google.com/citations?user=XKajkAEAAAAJ) and [Lattes](http://lattes.cnpq.br/9821465540967776).
+Full list on [ORCID](https://orcid.org/0000-0001-6351-2642), [Google Scholar](https://scholar.google.com/citations?user=XKajkAEAAAAJ) and [Lattes](http://lattes.cnpq.br/9821465540967776).
+
+## Open datasets & software
+
+| Year | Title | Type |
+|------|-------|------|
+| 2026 | [Elephant-Referee Model (ERM): context-rich drafting and zero-context refereeing for scientific work with AI agents](https://doi.org/10.5281/zenodo.24095540) | Software |
+| 2026 | [Dead laying hens in commercial cages (Dekalb): annotated images, verified negative frames and a detector–VLM cascade](https://doi.org/10.5281/zenodo.24041026) | Dataset |
+| 2026 | [Overhead videos, manual annotations and per-instance tracking outputs of small broiler groups for Unrest Index, travel-distance and optical-flow analyses](https://doi.org/10.5281/zenodo.23960761) | Dataset |
+| 2026 | [Does the lab-to-field gap hold for vision-language models? Zero-shot and LoRA benchmarks of open VLMs for structured leaf-symptom reading](https://doi.org/10.5281/zenodo.23898477) | Dataset |
+| 2026 | [PHVL: audited and unified public plant disease, pest and weed image datasets for vision-language models](https://doi.org/10.5281/zenodo.23896655) | Dataset |
+| 2026 | [Wi-Fi coverage and LoRa/Meshtastic link measurements on an agricultural campus (Fatec Pompeia, Brazil)](https://doi.org/10.5281/zenodo.23799604) | Dataset |
+
+## Books
+
+- *O Maestro do Caos: Inteligência Artificial, Pensamento Sistêmico e o Julgamento Humano que a Máquina Não Substitui* (2026)
+- *Sinais: Uma Startup Fictícia, Dilemas Reais* (2026)
+- *Think on Paper: The Cognitive Advantage the AI Age Cannot Replace* (2026)
 
 ## Stack
 
