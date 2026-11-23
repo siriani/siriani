@@ -44,8 +44,8 @@ allan@siriani
 OS:                    Ph.D., Agribusiness & Development — UNESP (2026, defended)
 Host:                  Centro de Inovação no Agronegócio (CIAg)
 Kernel:                Computer Vision x Deep Learning
-Uptime:                44 years, 4 months, 2 days
-Packages:              8 indexed papers, 18 total (Scholar: 131 citations)
+Uptime:                44 years, 6 months, 15 days
+Packages:              9 indexed papers, 19 total (Scholar: 131 citations)
 Disk:                  3 books (2026) + 6 open datasets/software (Zenodo)
 Shell:                 Python / PyTorch / TensorFlow / OpenCV
 Resolution:            YOLO + BoT-SORT + Kalman Filter
@@ -69,8 +69,8 @@ Contact.Scholar:       scholar.google.com/citations?user=XKajkAEAAAAJ
 Contact.Lattes:        lattes.cnpq.br/9821465540967776
 
 GitHub Stats
-Repos:                 55 public  |  Stars: 5
-Followers:             20         |  Since: 2016
+Repos:                 62 public  |  Stars: 7
+Followers:             24         |  Since: 2016
 ```
 
 ⬛🟥🟩🟨🟦🟪🟦⬜
@@ -84,7 +84,8 @@ Followers:             20         |  Since: 2016
 
 Ph.D. in Agribusiness and Development (UNESP, 2026), college professor at FATEC Pompeia, collaborating professor at UNESP, and Head of Research & Innovation at [CIAg](https://ciag.org.br). I build computer vision and deep learning systems for livestock monitoring — mainly multi-object tracking and behavior classification for laying hens — and lead applied R&D at the intersection of AI and agribusiness.
 
-- 🎓 Defended my Ph.D. in 2026: *Spatiotemporal Approaches and Dynamic Computer Vision Modeling for Laying Hen Behavior Classification*
+- 🎓 Ph.D. conferred in May 2026: *Spatiotemporal Approaches and Dynamic Computer Vision Modeling for Laying Hen Behavior Classification*
+- 🔎 Reviewer for *Scientific Reports* (Nature Portfolio) and evaluator at SIAD 2026 (UNESP)
 - 📚 Published 3 books in 2026, spanning AI/systems thinking, a startup narrative, and writing as a cognitive tool
 - 🌱 Exploring agentic AI / small language models for agronomic decision support
 - 💬 Ask me about multi-object tracking (YOLO, BoT-SORT), precision agriculture, or running ML training on a homelab instead of the cloud
@@ -94,6 +95,7 @@ Ph.D. in Agribusiness and Development (UNESP, 2026), college professor at FATEC 
 
 | Year | Title | Venue |
 |------|-------|-------|
+| 2026 | [Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos](https://doi.org/10.3390/ani16223653) | Animals |
 | 2026 | [OcluTrack: A Persistent Identity Tracking Framework for Individual Poultry Monitoring Under Dynamic Occlusion](https://doi.org/10.1109/ACCESS.2026.3745483) | IEEE Access |
 | 2026 | [Behavioral Welfare Monitoring in Laying Hens: From Ethology to Artificial Intelligence — A Narrative Review](https://doi.org/10.3390/agriengineering8090372) | AgriEngineering |
 | 2026 | [DynROI-Hybrid: Dynamic modeling of functional regions for feeding and drinking behavior detection in laying hens](https://doi.org/10.1016/j.compag.2026.111757) | Computers and Electronics in Agriculture |
