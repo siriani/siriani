@@ -86,6 +86,7 @@ Ph.D. in Agribusiness and Development (UNESP, 2026), college professor at FATEC 
 
 - 🎓 Ph.D. conferred in May 2026: *Spatiotemporal Approaches and Dynamic Computer Vision Modeling for Laying Hen Behavior Classification*
 - 🔎 Reviewer for *Scientific Reports* (Nature Portfolio), *Signal, Image and Video Processing* (Springer Nature) and *Frontiers in Veterinary Science*; evaluator at SIAD 2026 (UNESP)
+- 💰 PI of FAPESP grant 2026/18049-6 (vision-language models for plant pathology, Fatec Pompeia); associate researcher in the FAPESP Smart B100 Science for Development Center (2024/00985-1) and the PRONEX RICAS climate-intelligence network (2026/28830-7)
 - 📚 Published 3 books in 2026, spanning AI/systems thinking, a startup narrative, and writing as a cognitive tool
 - 🌱 Exploring agentic AI / small language models for agronomic decision support
 - 💬 Ask me about multi-object tracking (YOLO, BoT-SORT), precision agriculture, or running ML training on a homelab instead of the cloud
@@ -95,7 +96,7 @@ Ph.D. in Agribusiness and Development (UNESP, 2026), college professor at FATEC 
 
 | Year | Title | Venue |
 |------|-------|-------|
-| 2026 | [Detect, Then Verify: A Local Vision–Language Model Validates CNN Detections of Dead Hens in Layer Cages Without Training](https://doi.org/10.3390/asi0004745642) | Applied System Innovation |
+| 2027 | [Detect, Then Verify: A Local Vision–Language Model Validates CNN Detections of Dead Hens in Layer Cages Without Training](https://doi.org/10.3390/asi0004745642) | Applied System Innovation |
 | 2026 | [Body-Length-Normalized Nearest-Neighbor Distance for Camera-Based Assessment of Broiler Spatial Responses to Thermal Exposure](https://doi.org/10.3390/ani16244086) | Animals |
 | 2026 | [Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos](https://doi.org/10.3390/ani16223653) | Animals |
 | 2026 | [OcluTrack: A Persistent Identity Tracking Framework for Individual Poultry Monitoring Under Dynamic Occlusion](https://doi.org/10.1109/ACCESS.2026.3745483) | IEEE Access |
